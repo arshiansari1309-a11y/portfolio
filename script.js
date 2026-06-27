@@ -1,5 +1,24 @@
 // Project Database for Dynamic Fullscreen Modal
 const projectData = {
+  "client-portal": {
+    title: "Innovise Client Portal — Full-Stack Web Application",
+    tag: "Development",
+    client: "Innovise Consultants",
+    tools: "Next.js, Supabase, Vercel",
+    role: "Full-Stack Developer",
+    results: "24/7 Client Access",
+    metricNum: "24/7",
+    metricLabel: "Self-Service",
+    desc: "Built a secure client-facing portal for a finance and compliance consulting firm where clients can log in, view their documents, and track their active services — all in one place. This reduced manual follow-up calls and gave clients 24/7 self-service access to their compliance documents.",
+    images: ["client_portal_mockup.png"],
+    deliverables: [
+      "Authenticated login (Supabase Auth)",
+      "Role-based dashboard per client",
+      "Document visibility panel",
+      "Service status tracking",
+      "Deployed live on Vercel"
+    ]
+  },
   "everglow-branding": {
     title: "EverGlow Jewels — Luxury Brand Identity & Digital Marketing Campaign",
     tag: "Branding",
